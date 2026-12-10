@@ -1,0 +1,11 @@
+Lors du module 2, la notion que j’ai trouvé la plus intéressante était celle apprise lors de l’exercice de la séance 3 : la robotique molle. Plus particulièrement, j’ai beaucoup aimé travailler sur de la robotique assistée d’une pompe à air afin de créer nos propres projets gonflables. L’apprentissage à travers l’expérimentation m’a fait réaliser qu’il existe un vaste monde à découvrir au niveau de l’utilisation de matériau mous et malléables, comme les sacs en plastiques que nous avons utilisés. Ceci m’a donné envie d’en apprendre plus sur le sujet et de faire des recherches sur ce type de matériaux afin de potentiellement l’intégrer dans mon projet final. Lors de mon expérimentation, je n’ai pas pris de photos de notre projet, cependant, j’en ai quelques-unes d’une autre session.
+ 
+
+1.	Ce que j'ai trouvé le plus difficile 
+•	Quelle notion, technique ou expérimentation vous a posé le plus de défis ? 
+•	Qu'est-ce qui vous a semblé difficile à comprendre ou à réaliser ? 
+•	Comment avez-vous tenté de surmonter ces difficultés ? 
+•	Quelles questions restent en suspens ? 
+La partie que j’ai trouvée la plus difficile durant le 2e module était la configuration de circuits électroniques avec le Breadboard. En effet, j’avais de la difficulté à saisir l’utilité de chacune des « Pins » du ESP32 et à connecter mes composantes électroniques aux bons endroits. Lors des cours, j’ai tenté de m’améliorer en cette matière en faisant des recherches externes sur le fonctionnement plus précis d’un ESP32, mais sans succès : je ne saisis toujours pas comment faire fonctionner le tout. En ce sens, la question qui reste pour moi en suspens est « Comment faire pour maîtriser le ESP32? »
+
+L'objectif est de prendre du recul sur votre expérience, de reconnaître vos apprentissages et vos défis, et de réfléchir aux notions que vous aimeriez approfondir ou réinvestir dans votre projet final.
